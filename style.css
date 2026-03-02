@@ -1,0 +1,529 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  color: #111;
+  background-color: #fafafa;
+}
+
+h2, h3 {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* ================= HEADER ================= */
+
+.centered-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.centered-header .logo {
+  font-size: 42px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.centered-header .subtitle {
+  display: block;
+  font-size: 16px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+.centered-nav {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+  justify-content: center;
+}
+
+.centered-nav a {
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+/* ================= BANNER ================= */
+
+.banner-image {
+  width: 100vw;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  margin: 0;
+}
+
+/* ================= CIRCLE SLIDER ================= */
+
+.circle-slider {
+  overflow: hidden;
+  padding: 40px 0;
+  background: #fff;
+}
+
+.circle-track {
+  display: flex;
+  gap: 30px;
+  animation: scroll-right 20s linear infinite;
+}
+
+.circle-track img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+@keyframes scroll-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  padding: 60px 40px 40px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.hero-green { color: #708238; }
+.hero-blue { color: #6f7f8f; }
+
+/* ================= MOVING BANNER ================= */
+
+.moving-banner {
+  width: 100%;
+  overflow: hidden;
+  background: #fff;
+  padding: 50px 0;
+  margin-top: 80px;
+}
+
+.moving-banner img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  animation: slideLeftToRight 6s cubic-bezier(0.65, 0.05, 0.36, 1) forwards;
+  opacity: 0;
+}
+
+@keyframes slideLeftToRight {
+  0% { transform: translateX(-100%); opacity: 0; }
+  60% { opacity: 1; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+/* ================= PRODUCTS ================= */
+
+#products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.product-card h3 {
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ================= LIMITED EDITION ================= */
+
+.limited-banner {
+  margin: 90px auto 0;
+  max-width: 720px;
+  padding: 55px 50px;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.limited-title {
+  font-size: 18px;
+  letter-spacing: 4px;
+  margin-bottom: 34px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.limited-products {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.limited-product {
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* ================= IMAGE BREAK ================= */
+
+.image-break {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.image-break img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+/* ================= ABOUT ================= */
+
+#about {
+  padding: 20px 40px 0;
+  text-align: center;
+}
+
+.philosophy-banner {
+  width: 900px;
+  max-width: 90%;
+  margin: 0 auto 60px;
+  padding: 60px 55px;
+  background: rgba(235, 235, 235, 0.6);
+  text-align: center;
+  box-sizing: border-box;
+  border-radius: 18px;
+  backdrop-filter: blur(3px);
+}
+
+#about .philosophy-banner h2 {
+  font-size: 2.6rem;
+  letter-spacing: 2px;
+  margin-bottom: 36px;
+  color: #000;
+}
+
+#about .philosophy-banner p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: #000;
+  margin: 0 auto 24px;
+  max-width: 100%;
+}
+
+/* ================= BANNER 8 ================= */
+
+.banner8-section {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  margin: 60px 0;
+}
+
+.banner8-section .banner8-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.banner8-button {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  color: #111;
+  padding: 12px 28px;
+  font-size: 14px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.banner8-button:hover {
+  background-color: #f0f0f0;
+  color: #000;
+}
+
+/* ================= WHY CHOOSE ================= */
+
+.why-choose {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.why-choose h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.ticks-list {
+  max-width: 700px;
+  margin: 20px auto 0;
+  list-style: none;
+  padding: 0;
+}
+
+.centered-ticks li {
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.centered-ticks li strong {
+  color: #708238;
+  margin-right: 6px;
+}
+
+/* ================= CTA ================= */
+
+.wildlife-cta {
+  text-align: center;
+  margin: 120px 0;
+}
+
+.cta-button {
+  background-color: #5f7fa3;
+  color: #ffffff;
+  padding: 16px 34px;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #4f6f92;
+}
+
+.cta-links {
+  display: none;
+  margin-top: 20px;
+}
+
+.cta-links a {
+  display: block;
+  margin: 10px 0;
+  text-decoration: none;
+  font-size: 14px;
+  color: #5f7fa3;
+  letter-spacing: 0.5px;
+}
+
+.cta-links a:hover {
+  text-decoration: underline;
+}
+
+/* ================= SERVICES ROW ================= */
+
+.services-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 80px 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-item {
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.service-icon {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.service-item h4 {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.service-item p {
+  margin-bottom: 14px;
+  color: #111;
+}
+
+.service-link {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #111;
+  border-bottom: 1px solid rgba(0,0,0,0.4);
+  padding-bottom: 2px;
+}
+
+.service-link:hover {
+  opacity: 0.7;
+}
+
+/* ================= NEWSLETTER ================= */
+
+.contact-divider {
+  width: 70%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.15);
+  margin: 80px auto 0;
+}
+
+.newsletter {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.newsletter-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000;
+  margin-bottom: 16px;
+}
+
+.newsletter-text {
+  font-size: 16px;
+  color: #111;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.newsletter-form input {
+  padding: 14px;
+  width: 100%;
+  max-width: 400px;
+  font-size: 14px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(0,0,0,0.3);
+}
+
+.newsletter-form button {
+  padding: 14px 36px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  opacity: 0.85;
+}
+
+/* ================= TABLE ================= */
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+table, th, td {
+  border: 1px solid #111;
+}
+
+th, td {
+  padding: 8px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* ================= FOOTER ================= */
+
+footer, #footer {
+  padding: 30px;
+  font-size: 12px;
+  color: #777;
+  text-align: center;
+}
+/* ================= ISSUES PAGE IMPROVEMENTS ================= */
+
+/* Center all industry titles and increase font size */
+.industry-title {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 3rem;           /* bigger font for all titles */
+  margin-bottom: 20px;
+}
+
+/* Center all paragraphs and make font slightly larger */
+.industry-text {
+  font-size: 16px;           /* slightly bigger paragraph */
+  max-width: 900px;          /* keeps it centered nicely */
+  margin: 20px auto;         /* centers paragraph */
+  text-align: center;        /* center text */
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Make all industry images full width and centered */
+.industry-image {
+  width: 100%;               /* full width */
+  max-width: 100%;
+  height: auto;              /* maintain aspect ratio */
+  display: block;
+  margin: 30px 0;            /* spacing above and below */
+  border-radius: 12px;       /* keep your rounded corners */
+}
+
+/* ================= ALL SKIN TYPES SECTION ================= */
+
+.right-headline h1 {
+  text-transform: uppercase;  
+  text-align: center;         
+  font-size: 3rem;            /* bigger font */
+  margin-bottom: 20px;
+}
+
+.right-headline + p {
+  font-size: 16px;            
+  text-align: center;         
+  max-width: 900px;           
+  margin: 0 auto 30px auto;   
+  line-height: 1.8;
+}
+
+/* Make the “all skin types” image full width */
+.right-headline + p + .industry-image,
+.right-headline + img {
+  width: 100%;               
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 30px 0;            
+  border-radius: 12px;
+}
